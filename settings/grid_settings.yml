@@ -1,0 +1,14 @@
+# Hyperparameter grid for the Tsetlin Machine (tmu TMClassifier).
+# Every combination of the values below is evaluated with stratified k-fold cross-validation.
+# The values selected in the paper were: number_of_clauses 150, T 35, s 5,
+# boost_true_positive_feedback 10, clause_drop_p 0.01, literal_drop_p 0.01.
+
+TMClassifier:
+    number_of_clauses: [50, 100, 150]
+    T: [10, 20, 35]
+    s: [3, 5]
+    boost_true_positive_feedback: [1, 10]
+    weighted_clauses: [False]
+    clause_drop_p: [0.01]
+    literal_drop_p: [0.01]
+    platform: ['CPU']
