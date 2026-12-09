@@ -1,6 +1,6 @@
 # Tsetlin Machines for chronic pain and psychological distress
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020323.svg)](https://doi.org/10.5281/zenodo.25020323)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020323.svg)](https://doi.org/10.5281/zenodo.25020323) [![tests](https://github.com/martingorosito/tsetlin-pain-distress/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/tsetlin-pain-distress/actions/workflows/tests.yml)
 
 Code accompanying the paper:
 
