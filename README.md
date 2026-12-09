@@ -1,5 +1,7 @@
 # Tsetlin Machines for chronic pain and psychological distress
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020323.svg)](https://doi.org/10.5281/zenodo.25020323)
+
 Code accompanying the paper:
 
 > Gorosito, M. A., Yazidi, A., Sivertsen, B., & Haugerud, H. (2024). Precision medicine for student health:
@@ -84,3 +86,6 @@ MIT (see `LICENSE`).
 ## Citation
 
 If you use this code, please cite the paper above.
+
+
+The code itself is archived on Zenodo: [10.5281/zenodo.25020323](https://doi.org/10.5281/zenodo.25020323) (all versions).
