@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Precision Medicine for Student Health: Insights from Tsetlin Machines into Chronic Pain and Psychological Distress"
+type: software
+authors:
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+repository-code: "https://github.com/martingorosito/tsetlin-pain-distress"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Precision Medicine for Student Health: Insights from Tsetlin Machines into Chronic Pain and Psychological Distress"
+  authors:
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+    - family-names: "Yazidi"
+      given-names: "Anis"
+    - family-names: "Sivertsen"
+      given-names: "Børge"
+    - family-names: "Haugerud"
+      given-names: "Hårek"
+  collection-title: "Explainable Artificial Intelligence. xAI 2024. Communications in Computer and Information Science, vol. 2156"
+  publisher:
+    name: "Springer, Cham"
+  start: "42"
+  end: "65"
+  year: 2024
+  doi: "10.1007/978-3-031-63803-9_3"
